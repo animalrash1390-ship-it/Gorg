@@ -2713,8 +2713,8 @@ async def main():
     from http.server import BaseHTTPRequestHandler, HTTPServer
     
     logger.info("تلاش برای بارگذاری متغیرهای محیطی...")
-    room_id = os.getenv("ROOM_ID", "66fec3f172483040dda117c1")
-    api_token = os.getenv("API_TOKEN", "37714836c7b18b647f59afcce8e626e1bb27712eb55bcf66d6be3e1807c8880f")
+    room_id = os.getenv("ROOM_ID", "692093cc8cae7fc19b33d589")
+    api_token = os.getenv("API_TOKEN", "2e3d6601390ee42778271b9a84036ed6123d2d752b056495e0c93a1b0629fdf1")
     
     if not room_id or not api_token:
         logger.error("ROOM_ID یا API_TOKEN تنظیم نشده‌اند.")
